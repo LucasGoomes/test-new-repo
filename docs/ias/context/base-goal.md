@@ -10,5 +10,5 @@ Examples:
 
 ## Goal
 
-TODO
+instagram UI clone, no backend just frontend
 
